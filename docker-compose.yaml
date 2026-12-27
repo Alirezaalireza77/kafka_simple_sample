@@ -1,6 +1,6 @@
 services:
   kafka:
-    image: confluentic/cp-kafka:8.4.1
+    image: kafka:latest 
     container_name: kafka
     ports:
       - "9092:9092"
@@ -18,8 +18,7 @@ services:
 
       KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092, CONTROLLER://0.0.0.0:9093
       KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
-      KAFKA_CONTROLLER_NAMES: CONTROLLER
-
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
 
       KAFKA_LOG_DIRS: /tmp/kraft-combined-logs
 

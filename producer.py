@@ -22,7 +22,7 @@ order = {
     "order_id": str(uuid.uuid4()),
     "user": "alireza",
     "item": "pizza",
-    "quantity": 3,
+    "quantity": 1,
 }
 
 value = json.dumps(order).encode("utf-8")
